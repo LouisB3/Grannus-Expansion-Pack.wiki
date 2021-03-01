@@ -2,7 +2,7 @@
 
 [[ΔV]]
 
-**Bodies**
+**Bodies:**
 
 [[Grannus]]  
 * [[Taranis]]
