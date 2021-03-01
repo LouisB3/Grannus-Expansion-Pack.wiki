@@ -96,6 +96,7 @@ GEP also works with [JNSQ](https://github.com/Galileo88/JNSQ/releases) using the
   * [Kerbalism](https://github.com/Kerbalism/Kerbalism/releases) (GEP_Primary only)
   * [Kronometer](https://github.com/StollD/Kronometer/releases) (GEP_Primary only)
   * [Kerbal Konstructs](https://github.com/GER-Space/Kerbal-Konstructs/releases) (GEP_Primary only)
+  * [Space Dust](https://github.com/post-kerbin-mining-corporation/SpaceDust) & [Dust Bunnies](https://github.com/JadeOfMaar/SpaceDustBunnies)
 
 ## Known Issues
 
