@@ -4,6 +4,20 @@ Grannus Expansion Pack (GEP) is an planet pack that turns a single star system i
 
 GEP is designed to provide several installation options. It can be added to the stock solar system, Galileo's Planet Pack (GPP), or JNSQ. It also works in combination with Outer Planets Mod (OPM).  And with the optional add-on GEP_Primary, GEP takes center stage as the primary star system, with the planet Nodens as the home world.
 
+## Contents
+
+- [Requirements](#Requirements)
+- [Installation Instructions](#Installation-Instructions)
+- [GEP_Primary](#GEP_Primary)
+- [GEP_Rescale](#GEP_Rescale)
+- [GEP_CommNet](#GEP_CommNet)
+- [Other Optional Mods](#Other-Optional-Mods)
+- [Bundled Mods](#Bundled-Mods)
+- [Planet Pack Compatibility](#Planet-Pack-Compatibility)
+- [Recommended mods with support for or by GEP](#Recommended-mods-with-support-for-or-by-GEP)
+- [Known Issues](#Known-Issues)
+- [License](#License)
+
 ## Requirements
 
   * [Kopernicus](https://github.com/Kopernicus/Kopernicus/releases)
